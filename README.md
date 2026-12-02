@@ -2,7 +2,7 @@
 
 A containerized two-service Task Tracker application (`frontend` + `api` + PostgreSQL) built to demonstrate a complete 12-stage DevSecOps pipeline, high availability, auto-scaling, observability, and automated rollback on AWS.
 
-## Architecture & Networking
+## Architecture And Networking
 
 - **VPC (`10.0.0.0/16`)** across 2 Availability Zones (`us-east-1a`, `us-east-1b`):
   - **Public Subnets** (`10.0.1.0/24`, `10.0.2.0/24`): Host the Application Load Balancer (ALB) and NAT Gateway, routing `0.0.0.0/0` to the Internet Gateway (IGW).
