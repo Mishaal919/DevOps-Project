@@ -1,15 +1,17 @@
 # Stage 1: Install production dependencies
-FROM node:20.18.1-alpine3.20 AS builder
+FROM node:22.23.5-alpine3.24 AS builder
 WORKDIR /app
 COPY package.json package-lock.json* ./
 RUN npm install --omit=dev --no-audit --no-fund
 
 # Stage 2: Minimal non-root runtime image
-FROM node:20.18.1-alpine3.20 AS runner
+FROM node:22.23.5-alpine3.24 AS runner
 ENV NODE_ENV=production
 WORKDIR /app
 
-RUN addgroup -S appgroup && adduser -S appuser -G appgroup
+RUN apk upgrade --no-cache && \
+    rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx /opt/yarn* && \
+    addgroup -S appgroup && adduser -S appuser -G appgroup
 
 COPY --from=builder /app/node_modules ./node_modules
 COPY package.json ./
