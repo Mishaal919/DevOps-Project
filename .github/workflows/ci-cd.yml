@@ -2,13 +2,7 @@ name: DevSecOps 12-Stage Pipeline
 
 on:
   push:
-    branches:
-      - main
-      - 'feature/**'
-      - 'fix/**'
   pull_request:
-    branches:
-      - main
 
 permissions:
   id-token: write
@@ -266,7 +260,7 @@ jobs:
           input: api-image.tar
           format: table
           exit-code: '1'
-          ignore-unfixed: true
+          ignore-unfixed: false
           severity: 'HIGH,CRITICAL'
 
       - name: Scan Frontend image with Trivy (High/Critical)
@@ -275,7 +269,7 @@ jobs:
           input: frontend-image.tar
           format: table
           exit-code: '1'
-          ignore-unfixed: true
+          ignore-unfixed: false
           severity: 'HIGH,CRITICAL'
 
   stage-11-push-ecr:
