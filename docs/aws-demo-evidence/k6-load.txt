@@ -1,0 +1,40 @@
+
+
+  █ THRESHOLDS 
+
+    http_req_duration
+    ✓ 'p(95)<1500' p(95)=246.6ms
+
+    http_req_failed
+    ✓ 'rate<0.05' rate=0.36%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 8602   28.65029/s
+    checks_succeeded...: 99.63% 8571 out of 8602
+    checks_failed......: 0.36%  31 out of 8602
+
+    ✗ api health is 200
+      ↳  99% — ✓ 4285 / ✗ 16
+    ✗ tasks list is 200
+      ↳  99% — ✓ 4286 / ✗ 15
+
+    HTTP
+    http_req_duration..............: avg=232.5ms  min=208.78ms med=229.73ms max=1.25s p(90)=244.93ms p(95)=246.6ms 
+      { expected_response:true }...: avg=231.97ms min=208.78ms med=229.72ms max=1.25s p(90)=244.89ms p(95)=246.48ms
+    http_req_failed................: 0.36%  31 out of 8602
+    http_reqs......................: 8602   28.65029/s
+
+    EXECUTION
+    iteration_duration.............: avg=3.07s    min=619.92ms med=3.13s    max=5.51s p(90)=4.9s     p(95)=5.13s   
+    iterations.....................: 4301   14.325145/s
+    vus............................: 1      min=1          max=80
+    vus_max........................: 80     min=80         max=80
+
+    NETWORK
+    data_received..................: 8.1 MB 27 kB/s
+    data_sent......................: 1.1 MB 3.7 kB/s
+
+
+

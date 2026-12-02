@@ -1,0 +1,24 @@
+{
+  "started_utc": "2026-12-02T16:35:06.788746+00:00",
+  "desired_before": 4,
+  "all_instance_ids_before": [
+    "i-03ff3eac88efd860a",
+    "i-062920f8231475791",
+    "i-06a72f2227e6fc322",
+    "i-0fa0efbc517ccdc96"
+  ],
+  "healthy_before": [
+    "i-03ff3eac88efd860a",
+    "i-062920f8231475791",
+    "i-0fa0efbc517ccdc96"
+  ],
+  "terminated": "i-03ff3eac88efd860a",
+  "activity": "a74688de-7090-4aa0-0677-4cf809c387f9",
+  "verified_utc": "2026-12-02T16:41:59.633889+00:00",
+  "healthy_after": [
+    "i-062920f8231475791",
+    "i-068e408bf24c3576d",
+    "i-0fa0efbc517ccdc96"
+  ],
+  "desired_after": 4
+}

@@ -1,0 +1,4 @@
+12. Rolling Deploy & Smoke Test (Auto-Rollback)	Save previous image tag and update SSM parameter	2026-12-02T16:34:41.5145468Z Instance refresh status: Successful
+12. Rolling Deploy & Smoke Test (Auto-Rollback)	Run post-deployment smoke test	2026-12-02T16:34:41.6279302Z Health endpoints returned 200 OK. Verifying API CRUD roundtrip...
+12. Rolling Deploy & Smoke Test (Auto-Rollback)	Run post-deployment smoke test	2026-12-02T16:34:41.8901680Z Created smoke test task with ID: 2
+12. Rolling Deploy & Smoke Test (Auto-Rollback)	Run post-deployment smoke test	2026-12-02T16:34:41.9539138Z Smoke test PASSED.

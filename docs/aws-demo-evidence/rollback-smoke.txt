@@ -1,0 +1,6 @@
+Running smoke test against: http://devops-t-Alb-fs8IUwUMFcfR-821558401.us-east-1.elb.amazonaws.com
+Attempt 1/12: checking frontend and API health...
+Health endpoints returned 200 OK. Verifying API CRUD roundtrip...
+Created smoke test task with ID: 12
+Cleaned up smoke test task ID: 12
+Smoke test PASSED.

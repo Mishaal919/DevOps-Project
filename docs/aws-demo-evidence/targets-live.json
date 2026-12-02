@@ -1,0 +1,29 @@
+{
+  "observed_utc": "2026-12-02T16:20:48.783190+00:00",
+  "data": {
+    "FrontendTarget": [
+      [
+        "i-0dd053b981d5ef7d9",
+        3000,
+        "healthy"
+      ],
+      [
+        "i-0e193757e24d39cc7",
+        3000,
+        "healthy"
+      ]
+    ],
+    "ApiTarget": [
+      [
+        "i-0e193757e24d39cc7",
+        3001,
+        "healthy"
+      ],
+      [
+        "i-0dd053b981d5ef7d9",
+        3001,
+        "healthy"
+      ]
+    ]
+  }
+}

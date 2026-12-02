@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-12-02T16:37:17.413215+00:00",
+  "exercise": "API handles a database rejection of a uniquely named synthetic task",
+  "public_probes": [
+    "{\"error\":\"Failed to create task\"}\n500",
+    "{\"error\":\"Failed to create task\"}\n500",
+    "{\"error\":\"Failed to create task\"}\n500",
+    "{\"error\":\"Failed to create task\"}\n500",
+    "{\"error\":\"Failed to create task\"}\n500",
+    "{\"error\":\"Failed to create task\"}\n500"
+  ],
+  "fault_removed_utc": "2026-12-02T16:37:31.203411+00:00",
+  "recovery_smoke": "Running smoke test against: http://devops-t-Alb-fs8IUwUMFcfR-821558401.us-east-1.elb.amazonaws.com\nAttempt 1/2: checking frontend and API health...\nHealth endpoints returned 200 OK. Verifying API CRUD roundtrip...\nCreated smoke test task with ID: 9\nCleaned up smoke test task ID: 9\nSmoke test PASSED.\n"
+}

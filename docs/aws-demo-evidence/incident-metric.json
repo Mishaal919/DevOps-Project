@@ -1,0 +1,10 @@
+{
+    "Label": "HTTPCode_Target_5XX_Count",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-12-02T21:37:00+05:00",
+            "Sum": 6.0,
+            "Unit": "Count"
+        }
+    ]
+}
