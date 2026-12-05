@@ -1,0 +1,33 @@
+{
+  "observed_utc": "2026-12-02T16:20:42.603067+00:00",
+  "data": {
+    "stack": "CREATE_COMPLETE",
+    "load_balancer": "devops-t-Alb-fs8IUwUMFcfR-821558401.us-east-1.elb.amazonaws.com",
+    "private_subnets": [
+      [
+        "subnet-038fbaee1d4eb7891",
+        "us-east-1a",
+        "10.0.11.0/24",
+        false
+      ],
+      [
+        "subnet-049d37722d4cdf897",
+        "us-east-1b",
+        "10.0.12.0/24",
+        false
+      ]
+    ],
+    "public_subnets": [
+      [
+        "subnet-00c828a14a7d6437f",
+        "us-east-1a",
+        "10.0.1.0/24"
+      ],
+      [
+        "subnet-0885fb957d373c32d",
+        "us-east-1b",
+        "10.0.2.0/24"
+      ]
+    ]
+  }
+}

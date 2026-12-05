@@ -1,0 +1,98 @@
+[
+  [
+    "2026-12-02T16:47:36.776000+00:00",
+    "Launching a new EC2 instance: i-08beeb6def7262ce8",
+    "At 2026-12-02T16:47:35Z an instance was launched in response to an instance refresh.",
+    "PreInService"
+  ],
+  [
+    "2026-12-02T16:47:34.926000+00:00",
+    "Terminating EC2 instance: i-062920f8231475791 - Waiting For ELB Connection Draining.",
+    "At 2026-12-02T16:47:34Z an instance was taken out of service in response to an instance refresh.",
+    "WaitingForELBConnectionDraining"
+  ],
+  [
+    "2026-12-02T16:44:39.313000+00:00",
+    "Terminating EC2 instance: i-0fa0efbc517ccdc96",
+    "At 2026-12-02T16:44:27Z a monitor alarm TargetTracking-devops-task-tracker-asg-AlarmLow-f8b3e720-1cc7-4003-be40-d260e8255e7f in state ALARM triggered policy devops-task-tracker-compute-Requests-sK6nClPowwEN changing the desired capacity from 3 to 2.  At 2026-12-02T16:44:38Z an instance was taken out of service in response to a difference between desired and actual capacity, shrinking the capacity from 3 to 2.  At 2026-12-02T16:44:39Z instance i-0fa0efbc517ccdc96 was selected for termination.",
+    "Successful"
+  ],
+  [
+    "2026-12-02T16:43:20.791000+00:00",
+    "Terminating EC2 instance: i-068e408bf24c3576d",
+    "At 2026-12-02T16:43:15Z a monitor alarm TargetTracking-devops-task-tracker-asg-AlarmLow-f8b3e720-1cc7-4003-be40-d260e8255e7f in state ALARM triggered policy devops-task-tracker-compute-Requests-sK6nClPowwEN changing the desired capacity from 4 to 3.  At 2026-12-02T16:43:20Z an instance was taken out of service in response to a difference between desired and actual capacity, shrinking the capacity from 4 to 3.  At 2026-12-02T16:43:20Z instance i-068e408bf24c3576d was selected for termination.",
+    "Successful"
+  ],
+  [
+    "2026-12-02T16:36:24.871000+00:00",
+    "Launching a new EC2 instance: i-068e408bf24c3576d",
+    "At 2026-12-02T16:36:22Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 3 to 4.",
+    "Successful"
+  ],
+  [
+    "2026-12-02T16:35:17.888000+00:00",
+    "Launching a new EC2 instance.  Status Reason: You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+    "At 2026-12-02T16:35:16Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 3 to 4.",
+    "Failed"
+  ],
+  [
+    "2026-12-02T16:35:09.458000+00:00",
+    "Terminating EC2 instance: i-03ff3eac88efd860a",
+    "At 2026-12-02T16:35:09Z instance i-03ff3eac88efd860a was taken out of service in response to a user request.",
+    "Successful"
+  ],
+  [
+    "2026-12-02T16:34:11.551000+00:00",
+    "Launching a new EC2 instance: i-06a72f2227e6fc322",
+    "At 2026-12-02T16:34:09Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 3 to 4.",
+    "Successful"
+  ],
+  [
+    "2026-12-02T16:33:14.925000+00:00",
+    "Launching a new EC2 instance.  Status Reason: You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+    "At 2026-12-02T16:33:13Z an instance was launched in response to an instance refresh.",
+    "Failed"
+  ],
+  [
+    "2026-12-02T16:33:13.458000+00:00",
+    "Terminating EC2 instance: i-0e193757e24d39cc7",
+    "At 2026-12-02T16:33:13Z an instance was taken out of service in response to an instance refresh.",
+    "Successful"
+  ],
+  [
+    "2026-12-02T16:25:54.612000+00:00",
+    "Launching a new EC2 instance: i-03ff3eac88efd860a",
+    "At 2026-12-02T16:25:46Z a monitor alarm TargetTracking-devops-task-tracker-asg-AlarmHigh-7a217a6a-07bb-4522-8b3c-831a92de7ce9 in state ALARM triggered policy devops-task-tracker-compute-Requests-sK6nClPowwEN changing the desired capacity from 2 to 4.  At 2026-12-02T16:25:52Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 4.",
+    "Successful"
+  ],
+  [
+    "2026-12-02T16:25:54.303000+00:00",
+    "Launching a new EC2 instance: i-0fa0efbc517ccdc96",
+    "At 2026-12-02T16:25:46Z a monitor alarm TargetTracking-devops-task-tracker-asg-AlarmHigh-7a217a6a-07bb-4522-8b3c-831a92de7ce9 in state ALARM triggered policy devops-task-tracker-compute-Requests-sK6nClPowwEN changing the desired capacity from 2 to 4.  At 2026-12-02T16:25:52Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 4.",
+    "Successful"
+  ],
+  [
+    "2026-12-02T16:23:29.241000+00:00",
+    "Launching a new EC2 instance: i-062920f8231475791",
+    "At 2026-12-02T16:23:27Z an instance was launched in response to an instance refresh.",
+    "Successful"
+  ],
+  [
+    "2026-12-02T16:23:27.159000+00:00",
+    "Terminating EC2 instance: i-0dd053b981d5ef7d9",
+    "At 2026-12-02T16:23:27Z an instance was taken out of service in response to an instance refresh.",
+    "Successful"
+  ],
+  [
+    "2026-12-02T16:07:36.821000+00:00",
+    "Launching a new EC2 instance: i-0e193757e24d39cc7",
+    "At 2026-12-02T16:07:32Z a user request update of AutoScalingGroup constraints to min: 2, max: 4, desired: 2 changing the desired capacity from 0 to 2.  At 2026-12-02T16:07:34Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.",
+    "Successful"
+  ],
+  [
+    "2026-12-02T16:07:36.754000+00:00",
+    "Launching a new EC2 instance: i-0dd053b981d5ef7d9",
+    "At 2026-12-02T16:07:32Z a user request update of AutoScalingGroup constraints to min: 2, max: 4, desired: 2 changing the desired capacity from 0 to 2.  At 2026-12-02T16:07:34Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.",
+    "Successful"
+  ]
+]

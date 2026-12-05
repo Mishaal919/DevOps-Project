@@ -1,0 +1,23 @@
+{
+  "observed_utc": "2026-12-02T16:20:44.536023+00:00",
+  "data": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Principal": {
+          "Federated": "arn:aws:iam::836885747358:oidc-provider/token.actions.githubusercontent.com"
+        },
+        "Action": "sts:AssumeRoleWithWebIdentity",
+        "Condition": {
+          "StringEquals": {
+            "token.actions.githubusercontent.com:aud": "sts.amazonaws.com"
+          },
+          "StringLike": {
+            "token.actions.githubusercontent.com:sub": "repo:Mishaal919@162731312/DevOps-Project@1480604817:ref:refs/heads/main"
+          }
+        }
+      }
+    ]
+  }
+}

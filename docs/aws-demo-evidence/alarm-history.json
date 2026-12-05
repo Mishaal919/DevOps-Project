@@ -1,0 +1,86 @@
+{
+  "devops-task-tracker-ServerErrors-4BwvZcP01B6Z": [
+    [
+      "2026-12-02T21:46:18.760000+05:00",
+      "StateUpdate",
+      "Alarm updated from ALARM to OK"
+    ],
+    [
+      "2026-12-02T21:40:18.794000+05:00",
+      "Action",
+      "Successfully executed action arn:aws:sns:us-east-1:836885747358:devops-task-tracker-alerts"
+    ],
+    [
+      "2026-12-02T21:40:18.759000+05:00",
+      "StateUpdate",
+      "Alarm updated from OK to ALARM"
+    ],
+    [
+      "2026-12-02T21:09:18.760000+05:00",
+      "StateUpdate",
+      "Alarm updated from INSUFFICIENT_DATA to OK"
+    ],
+    [
+      "2026-12-02T21:07:19.845000+05:00",
+      "ConfigurationUpdate",
+      "Alarm \"devops-task-tracker-ServerErrors-4BwvZcP01B6Z\" created"
+    ]
+  ],
+  "devops-task-tracker-UnhealthyAPI-KiE1x6AMmLqR": [
+    [
+      "2026-12-02T21:46:26.925000+05:00",
+      "StateUpdate",
+      "Alarm updated from ALARM to OK"
+    ],
+    [
+      "2026-12-02T21:37:26.964000+05:00",
+      "Action",
+      "Successfully executed action arn:aws:sns:us-east-1:836885747358:devops-task-tracker-alerts"
+    ],
+    [
+      "2026-12-02T21:37:26.923000+05:00",
+      "StateUpdate",
+      "Alarm updated from OK to ALARM"
+    ],
+    [
+      "2026-12-02T21:35:26.924000+05:00",
+      "StateUpdate",
+      "Alarm updated from ALARM to OK"
+    ],
+    [
+      "2026-12-02T21:26:27.011000+05:00",
+      "Action",
+      "Successfully executed action arn:aws:sns:us-east-1:836885747358:devops-task-tracker-alerts"
+    ],
+    [
+      "2026-12-02T21:26:26.926000+05:00",
+      "StateUpdate",
+      "Alarm updated from OK to ALARM"
+    ],
+    [
+      "2026-12-02T21:23:26.924000+05:00",
+      "StateUpdate",
+      "Alarm updated from ALARM to OK"
+    ],
+    [
+      "2026-12-02T21:11:26.968000+05:00",
+      "Action",
+      "Successfully executed action arn:aws:sns:us-east-1:836885747358:devops-task-tracker-alerts"
+    ],
+    [
+      "2026-12-02T21:11:26.924000+05:00",
+      "StateUpdate",
+      "Alarm updated from OK to ALARM"
+    ],
+    [
+      "2026-12-02T21:07:26.924000+05:00",
+      "StateUpdate",
+      "Alarm updated from INSUFFICIENT_DATA to OK"
+    ],
+    [
+      "2026-12-02T21:07:19.895000+05:00",
+      "ConfigurationUpdate",
+      "Alarm \"devops-task-tracker-UnhealthyAPI-KiE1x6AMmLqR\" created"
+    ]
+  ]
+}
