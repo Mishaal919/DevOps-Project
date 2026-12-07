@@ -2,13 +2,7 @@ name: DevSecOps 12-Stage Pipeline
 
 on:
   push:
-    branches:
-      - main
-      - 'feature/**'
-      - 'fix/**'
   pull_request:
-    branches:
-      - main
 
 permissions:
   id-token: write
@@ -108,6 +102,12 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Validate required shell scripts (ShellCheck)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y shellcheck
+          shellcheck scripts/build-and-test.sh scripts/smoke-test.sh
 
       - name: Lint API Dockerfile
         uses: hadolint/hadolint-action@v3.1.0
@@ -266,7 +266,7 @@ jobs:
           input: api-image.tar
           format: table
           exit-code: '1'
-          ignore-unfixed: true
+          ignore-unfixed: false
           severity: 'HIGH,CRITICAL'
 
       - name: Scan Frontend image with Trivy (High/Critical)
@@ -275,7 +275,7 @@ jobs:
           input: frontend-image.tar
           format: table
           exit-code: '1'
-          ignore-unfixed: true
+          ignore-unfixed: false
           severity: 'HIGH,CRITICAL'
 
   stage-11-push-ecr:
